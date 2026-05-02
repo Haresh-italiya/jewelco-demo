@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 E-Commerce Demo (Next.js)
 
-## Getting Started
+This is a demo eCommerce application built using Next.js as part of an interview assignment. It demonstrates product listing, product details, and cart functionality using a public API.
 
-First, run the development server:
+---
+
+## 🚀 Features
+
+* 🛍️ Product listing from API
+* 📄 Product detail page
+* 🛒 Add to cart / Remove from cart
+* 🔢 Cart quantity management
+* 💰 Dynamic price calculation
+* ⚡ Fast rendering with Next.js
+* 📱 Responsive UI
+
+---
+
+## 🛠️ Tech Stack
+
+* **Framework:** Next.js
+* **Language:** JavaScript / TypeScript
+* **Styling:** (Tailwind / etc.)
+* **State Management:** (Context API / Redux )
+
+---
+
+## 🌐 API Used
+
+This project uses the Fake Store API:
+
+* https://fakestoreapi.com/products
+* https://fakestoreapi.com/products/:id
+
+---
+
+## 🔐 Environment Variables
+
+Create a .env.local file in the root of your project:
+
+NEXT_PUBLIC_API_BASE_URL=https://fakestoreapi.com
+
+## ⚙️ Setup Instructions
 
 ```bash
+# Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+
+# Install dependencies
+npm install
+
+# Run the app
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ▶️ Run Locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open:
+http://localhost:3000
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 👤 Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Haresh Italiya
+* GitHub: https://github.com/Haresh-italiya
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 📄 Note
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is built for demonstration purposes and uses a public API for mock data.
